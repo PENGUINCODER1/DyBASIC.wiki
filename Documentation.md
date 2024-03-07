@@ -72,7 +72,7 @@ Goes to the line number in the code that was specified.
 
 `GOTO;([$RAW]value)`
 * `value` can take both raw and `$INT` input.
-### The 'LBL' Function
+### The `LBL` Function
 Adds a label into the code.
 
 `LBL;([@RAW]name)`

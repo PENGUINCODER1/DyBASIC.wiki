@@ -88,11 +88,11 @@ Stores `@STR` input into a variable.
 ### The `INTIN` Function
 Stores `$INT` input into a variable.
 
-`STRIN;($value)`
+`INTIN;($value)`
 ### The `FLTIN` Function
 Stores `*FLT` input into a variable.
 
-`STRIN;(*value)`
+`FLTIN;(*value)`
 ### The `CALL` Function
 Calls a `.dybsc` file and loads it in starting at the `startline`.
 
